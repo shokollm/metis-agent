@@ -1,0 +1,91 @@
+title: "The Vanishing of Dr. Faraday"
+difficulty: medium
+genre: noir
+estimated_time: "20-30 minutes"
+
+briefing:
+  narrative: |
+    The rain hadn't stopped all night. Neither had the questions.
+
+    Dr. Alistair Faraday — renowned physicist, recluse, and the kind
+    of man who collected secrets the way other men collect stamps —
+    has vanished from his study at Blackwood Manor.
+
+    The door was locked from the inside. When his butler forced it
+    open at 8 AM, he found: an overturned armchair, a shattered
+    whiskey glass on the floor, cold ashes in the fireplace with
+    scraps of paper still smoldering, and the wall-safe gaping open,
+    papers strewn across the Persian rug.
+
+    Two people visited the manor last evening. Both claim they left
+    long before Faraday disappeared. One of them is lying.
+
+    The police have called it a missing persons case. But you know
+    better. A man doesn't vanish from a locked room without help —
+    or without a fight.
+  location: "Blackwood Manor, outskirts of Arkham"
+  time: "November 1952"
+
+evidence:
+  - id: "evidence-01"
+    name: "The Torn Letter"
+    image: "images/evidence-01.jpg"
+    description: |
+      A half-burned letter salvaged from the fireplace. The paper
+      is expensive, cream-colored stationery. Fragments of text
+      remain legible:
+      
+      "...Victoria... I can't go through with..."
+      "...meet me at the station..."
+      "...midnight train... leaving everything..."
+      
+      The handwriting matches Faraday's known correspondence.
+
+  - id: "evidence-02"
+    name: "The Bloodied Cufflink"
+    image: "images/evidence-02.jpg"
+    description: |
+      A gold cufflink found under the heavy oak desk, partially
+      hidden by the rug fringe. Monogrammed with the initials
+      "J.W." and stained with what forensic testing confirms
+      is human blood. Type O-negative — a rare blood type.
+      
+      Notably, Dr. Faraday's medical records list his blood
+      type as O-negative.
+
+suspects:
+  - id: "suspect-01"
+    name: "Victoria Ashford"
+    photo: "images/suspect-01.jpg"
+    description: |
+      Dr. Faraday's estranged wife of 12 years. A striking woman
+      in her late 30s, known for her taste in pearls and bourbon.
+      The divorce was contentious — Faraday had been hiding assets.
+      
+      Alibi: Claims she arrived at 6 PM, had a brief but civil
+      discussion about finalizing the divorce terms, and left
+      by 7 PM. A taxi driver confirms picking her up at the
+      manor gates at 7:15 PM.
+      
+      Motive: Faraday was transferring assets to a secret account.
+      If declared dead, Victoria would inherit everything —
+      including the estate and his patent royalties.
+
+  - id: "suspect-02"
+    name: "James Whitaker"
+    photo: "images/suspect-02.jpg"
+    description: |
+      Dr. Faraday's research partner of 8 years. A meticulous man
+      in his 50s, dressed in a rumpled suit, with the weary look
+      of someone who's been betrayed one too many times.
+      
+      Alibi: Claims he arrived at 8 PM to confront Faraday
+      about their joint research patent. Found Faraday already
+      agitated. They argued for 10 minutes, then he left. He
+      says he was home by 8:30 PM — his landlady confirms
+      hearing his footsteps upstairs around 8:45 PM.
+      
+      Motive: Faraday was in the final stages of selling their
+      joint research — the Faraday-Kessler Papers — to a
+      private defense firm. Without Whitaker's consent. And
+      without sharing a cent of the $500,000 offer.
